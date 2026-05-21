@@ -1,4 +1,4 @@
-import App as st
+import streamlit as st
 import pandas as pd
 import pickle
 import numpy as np
@@ -6,7 +6,9 @@ import numpy as np
 # -----------------------------
 # Load Model
 # -----------------------------
-model = pickle.load(open("Logistic_model.pkl", "rb"))
+# model = pickle.load(open("Logistic_model.pkl", "rb"))
+import joblib
+model = joblib.load("Logistic_model.pkl")
 
 # -----------------------------
 # Page Config
